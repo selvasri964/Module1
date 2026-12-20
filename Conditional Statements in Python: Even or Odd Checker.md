@@ -22,8 +22,11 @@ else:
 ## Output
 
 4
-EVEN 
+
+EVEN
+
 5 
+
 ODD
 
 
