@@ -12,16 +12,21 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+```
 a=int(input())
 if a%2==0:
     print("EVEN")
 else:
     print("ODD")
-
+```
 ## Output
 
-<img width="1222" height="522" alt="image" src="https://github.com/user-attachments/assets/38c4cef3-5472-448e-8434-6b0e6799cbcd" />
+4
+EVEN 
+5 
+ODD
 
 
 ## Result
+
+Thus , the python program to print odd and evan numbers is excecuted succesfully.
